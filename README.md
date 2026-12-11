@@ -21,7 +21,7 @@ Saya membangun aplikasi web yang menyelesaikan masalah nyata di lapangan—serta
 | **[SKRIPSI-AGENT](https://github.com/mfadhilmumin/SKRIPSI-AGENT)** | Menulis & menyunting dokumen langsung di Microsoft Word menggunakan AI tanpa proses *copy-paste* manual. | Laravel, Blade, AI Integration |
 | **[Presensi AI](https://github.com/mfadhilmumin/presensi-ai)** | Monitoring kehadiran berbasis *Face Recognition* & *Liveness Location* untuk multi-peran (Siswa, Guru, Admin). | Laravel, PHP, Computer Vision |
 | **[SIGPT](https://github.com/mfadhilmumin/SIGPT)** | Portal pemasaran, panduan KPR, & layanan pengaduan warga Perumahan Griya Putri Tattakang (3 peran pengguna). | Laravel, Blade, Tailwind CSS |
-| **[Toko Hasnah Fadhil](https://github.com/mfadhilmumin/toko-hasnah-fadhil)** | Web katalog UMKM ringan dengan *checkout* otomatis ke WhatsApp + panel admin stok & hutang-piutang. | TypeScript, Web App |
+| **[Toko Hasnah Fadhil](https://toko-hasnah-fadhil.vercel.app)** | Web katalog UMKM (91 produk, 13 kategori) dengan UI Liquid Glass biru selaras logo resmi, integrasi medsos, *checkout* WhatsApp, plus panel admin stok, transaksi, bon, & keamanan akun. | Laravel 13, React, TypeScript, Tailwind CSS |
 | **[VR Masjid Syekh Yusuf](https://github.com/mfadhilmumin/vr-syusuf)** | Sistem informasi sekaligus tur interaktif berbasis Virtual Reality untuk Masjid Syekh Yusuf Gowa. | JavaScript, WebVR |
 
 ---
